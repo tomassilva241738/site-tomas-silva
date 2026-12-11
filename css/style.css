@@ -1,0 +1,176 @@
+body {
+    max-width: 1280px;
+    margin: 0 auto;
+    font-family: Courier;
+}
+
+header {
+    background-color: green;
+    text-align: center;
+    padding: 20px 0;
+}
+
+header h1 {
+    color: white;
+    margin: 0 0 20px 0;
+}
+
+header nav {
+    border: 2px solid white;
+    border-radius: 20px;
+    padding: 15px 0;
+    width: 50%; 
+    margin: 0 auto;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+}
+
+.header_caixa_filmes {
+    background-color: black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    padding: 25px 0 70px 0;
+} 
+
+.footer_caixa_filmes {
+    background-color: black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-bottom: 30px;
+    gap: 95px;
+} 
+
+.card_clicavel {
+    text-decoration: none;
+    color: white;
+    display: flex;
+}
+ 
+
+.card {
+    border: 1px solid rgb(0, 255, 0);
+    background-color: rgba(0, 255, 0, 0.25);
+    border-radius: 20px;
+    width: 300px;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.card:hover {
+    border: 1px solid rgb(255, 255, 0);
+    background-color: rgba(255, 255, 0, 0.75);
+    width: 300px;
+    border-radius: 20px;
+}
+
+.card h3 {
+    margin: 0 15px 15px 15px;
+}
+
+.card img {
+    width: 300px;
+    height: 350px;
+    margin-bottom: 15px;
+}
+  
+.card p {
+    margin: 0 20px;
+}
+
+footer {
+    background-color: green;
+    color: white;
+    text-align: center;
+    padding: 5px 0 5px 0;
+}
+
+@media (max-width: 800px) {
+    
+    header nav {
+        width: 90%;
+    }
+
+    .card {
+        border: 1px solid rgb(255, 0, 0);
+        background-color: rgba(255, 0, 0, 0.25);
+        width: 300px;
+        border-radius: 0px;
+        padding-bottom: 0; 
+    }
+
+    .card p{
+        display: none;
+    }
+
+    .card img{
+        margin-bottom: 0;
+    }
+
+    .card:hover {
+        border: 1px solid rgb(255, 255, 0);
+        background-color: rgba(255, 255, 0, 0.75);
+        width: 300px;
+        border-radius: 0px;
+    }
+
+    .header_caixa_filmes {
+        gap: 70px;
+    }
+
+    .footer_caixa_filmes {
+        gap: 70px;
+    }
+
+}
+
+.pagina_filme {
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.pagina_filme h2 {
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.pagina_filme img {
+    width: 300px;
+    border: 2px solid rgb(0, 255, 0);
+    border-radius: 20px;
+    margin-bottom: 30px;
+}
+
+.pagina_filme p {
+    max-width: 650px;
+    margin-bottom: 35px;
+}
+
+.btn_voltar {
+    background-color: rgba(0, 255, 0, 0.25);
+    border: 1px solid rgb(0, 255, 0);
+    border-radius: 15px;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+}
+
+.btn_voltar:hover {
+    background-color: rgba(255, 255, 0, 0.75);
+    border-color: rgb(255, 255, 0);
+    color: black;
+}
