@@ -7,7 +7,7 @@ Site desenvolvido na UC02833 do curso de Técnico/a de Desenvolvimento de Softwa
 - CSS
 
 ## Ver o site
-(link do site, que vão obter no passo 10)
+https://tomassilva241738.github.io/site-tomas-silva/
 
 ## Autor
 Tomás Silva, 10.º C
